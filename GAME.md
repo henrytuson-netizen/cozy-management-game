@@ -17,6 +17,8 @@ disagrees with it, this file wins. Update it when a decision changes.
 - Main puzzle: where you place things, and growing the business
 - Buy more land, renovate, and decorate with beautiful things
 - No set goals beyond earning money and buying more land
+- Time is always running
+- Edit on the fly: place, move and remove things while the game runs
 - No setbacks for now
 
 Loop: arrange the campsite, campers stay and pay, spend on land,
@@ -29,7 +31,6 @@ renovations and decorations, repeat.
 - Stay pure chill: no setbacks, the fun is decorating
 
 ## Open
-- [ ] How time passes: day by day, or always running with pause and speed
 - [ ] Engine or tools
 - [ ] Name
 - [ ] Price
