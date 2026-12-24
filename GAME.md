@@ -39,7 +39,7 @@ renovations and decorations, repeat.
 No playable for a long while. Full plan, then concepts and mockups, then code.
 
 1. Game plan (below), approved
-2. Concepts and mockups, approved
+2. Concepts and mockups (first pass in `concepts/`), approved
 3. Art style test: tent, firepit, one camper, one patch of ground
 4. Only then, the first playable
 
