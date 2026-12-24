@@ -8,18 +8,18 @@ disagrees with it, this file wins. Update it when a decision changes.
 - Genre: cozy management, with its own particular art style
 - Art style: hand-drawn, RimWorld-like look (our own original art)
 - Camera: top-down first (isometric was also mentioned; maybe later)
+- What you manage: a campsite. Lay it out, campers visit, earn and expand
 - Sold on itch.io first
 - No deadline
 - Scope: sized for one person
 
 ## Open
-- [ ] What the player manages
 - [ ] Engine or tools
 - [ ] Name
 - [ ] Price
 
 ## First milestone
-One customer, one job, one reward, playable from start to finish (proposed).
+One camper arrives, you place a tent and a firepit, the camper pays (proposed).
 
 ## Hosting
 Cloudflare for a playable test link (planned, not set up yet).
