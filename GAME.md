@@ -6,12 +6,13 @@ disagrees with it, this file wins. Update it when a decision changes.
 ## Decided
 - A new, real game to sell (not a tech demo)
 - Genre: cozy management, with its own particular art style
+- Art style: hand-drawn, RimWorld-like look (our own original art)
 - Sold on itch.io first
 - No deadline
 - Scope: sized for one person
 
 ## Open
-- [ ] Art style
+- [ ] Camera: top-down, isometric, or both (both were mentioned)
 - [ ] What the player manages
 - [ ] Engine or tools
 - [ ] Name
