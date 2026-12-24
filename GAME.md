@@ -7,12 +7,12 @@ disagrees with it, this file wins. Update it when a decision changes.
 - A new, real game to sell (not a tech demo)
 - Genre: cozy management, with its own particular art style
 - Art style: hand-drawn, RimWorld-like look (our own original art)
+- Camera: top-down first (isometric was also mentioned; maybe later)
 - Sold on itch.io first
 - No deadline
 - Scope: sized for one person
 
 ## Open
-- [ ] Camera: top-down, isometric, or both (both were mentioned)
 - [ ] What the player manages
 - [ ] Engine or tools
 - [ ] Name
