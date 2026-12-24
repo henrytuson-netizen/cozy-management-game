@@ -6,8 +6,8 @@ disagrees with it, this file wins. Update it when a decision changes.
 ## Decided
 - A new, real game to sell (not a tech demo)
 - Genre: cozy management, with its own particular art style
-- Art style: hand-drawn, RimWorld-like, beautiful and polished, never childish (our own original art). The first mockups in `concepts/` were rejected
-- Camera: tilted from above, not true top-down (isometric maybe later)
+- Art style: slightly hand-drawn and painted, RimWorld-like, beautiful and polished, never childish (our own original art). The first mockups in `concepts/` were rejected
+- Camera: almost true top-down, very slightly tilted
 - What you manage: a campsite. Lay it out, campers visit, earn and expand
 - Sold on itch.io first
 - No deadline
@@ -96,7 +96,7 @@ Top: money, campers on site, pause and speed. Bottom: build bar (Stay,
 Comfort, Pretty, Land). Click a camper to see likes and mood.
 
 ### Look and sound
-- Clean confident outlines, soft shading, textured ground, warm light
+- Slightly hand-drawn ink lines, painted colour and texture, soft warm light
 - Campers are small chunky people with a hat or prop that tells them apart
 - Day slowly turns to lantern-lit night
 - Birds, fire crackle, soft acoustic loops
