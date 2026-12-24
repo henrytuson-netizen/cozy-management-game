@@ -96,7 +96,7 @@ Top: money, campers on site, pause and speed. Bottom: build bar (Stay,
 Comfort, Pretty, Land). Click a camper to see likes and mood.
 
 ### Look and sound
-- Slightly hand-drawn ink lines, painted colour and texture, soft warm light
+- Slightly hand-drawn ink lines, painted pastel colours, very simple shapes, little detail
 - Campers are small chunky people with a hat or prop that tells them apart
 - Day slowly turns to lantern-lit night
 - Birds, fire crackle, soft acoustic loops
